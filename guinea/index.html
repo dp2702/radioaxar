@@ -375,15 +375,15 @@ const WALLET = '8x1G15KgVzHdTeVhULGPThfVfP68FeLiuTEy4AFmJRrT';
 // Our own radio apps: icon, accent color, and the Play link for the ones that are live.
 // The TUNO app (radio + TV + news from every country). The card stays hidden until the Play listing exists:
 // set live to true as soon as https://play.google.com/store/apps/details?id=com.axar.tuno opens.
-const TUNO = { live: false, app: 'com.axar.tuno' };
+const TUNO = { live: true, app: 'com.axar.tuno' };
 const PICKS = [
-  { code: 'HR', name: 'Radio Croatia', slug: 'croatia', accent: '#EF4B55', app: 'com.axar.croatianradios', live: false },
-  { code: 'RS', name: 'Radio Serbia', slug: 'serbia', accent: '#F0586A', app: 'com.axar.serbianradios', live: false },
+  { code: 'HR', name: 'Radio Croatia', slug: 'croatia', accent: '#EF4B55', app: 'com.axar.croatianradios', live: true },
+  { code: 'RS', name: 'Radio Serbia', slug: 'serbia', accent: '#F0586A', app: 'com.axar.serbianradios', live: true },
   { code: 'MK', name: 'Radio Macedonia', slug: 'mk', generated: true, accent: '#EF4C51', app: 'com.axar.makmedia', live: false },
-  { code: 'SI', name: 'Radio Slovenia', slug: 'slovenia', accent: '#4C9BFF', app: 'com.axar.slovenianradios', live: false },
-  { code: 'BG', name: 'Radio Bulgaria', slug: 'bulgaria', accent: '#3DD68C', app: 'com.axar.bulgarianradios', live: false },
-  { code: 'RO', name: 'Radio Romania', slug: 'romania', accent: '#FFD23F', app: 'com.axar.romanianradios', live: false },
-  { code: 'NL', name: 'Radio Netherlands', slug: 'netherlands', accent: '#FF8A3D', app: 'com.axar.dutchradios', live: false },
+  { code: 'SI', name: 'Radio Slovenia', slug: 'slovenia', accent: '#4C9BFF', app: 'com.axar.slovenianradios', live: true },
+  { code: 'BG', name: 'Radio Bulgaria', slug: 'bulgaria', accent: '#3DD68C', app: 'com.axar.bulgarianradios', live: true },
+  { code: 'RO', name: 'Radio Romania', slug: 'romania', accent: '#FFD23F', app: 'com.axar.romanianradios', live: true },
+  { code: 'NL', name: 'Radio Netherlands', slug: 'netherlands', accent: '#FF8A3D', app: 'com.axar.dutchradios', live: true },
   { code: 'GR', name: 'Radio Greece', slug: 'greece', accent: '#4DB0FF', app: 'com.axar.greekradios', live: false },
   { code: 'ME', name: 'Radio Montenegro', slug: 'montenegro', accent: '#E8B93A', app: 'com.axar.montenegrinradios', live: false },
   { code: 'BA', name: 'Radio Bosnia', slug: 'bosnia', accent: '#5B8DEF', app: 'com.axar.bosnianradios', live: false },
